@@ -31,8 +31,75 @@ export default function Home() {
 
   const projects = [
     {
+      title: "NewsFlow",
+      description: "A personalized RSS news aggregation platform delivering curated news through a fast, distraction-free reading experience.",
+      tags: ["Next.js", "TypeScript", "Supabase", "Tailwind"],
+      liveUrl: "https://newsflow.space",
+      previewAesthetic: (
+        <div className="w-full h-full relative">
+          <Image 
+            src="/media/img/newsflow_mockup.png" 
+            alt="NewsFlow Mockup" 
+            fill 
+            className="object-cover transition-transform duration-700 group-hover:scale-105"
+          />
+        </div>
+      )
+    },
+    {
+      title: "TEMS",
+      description: "A Transport Enquiry Management System built with Java 21 and Spring Boot for route search, seat booking, and admin operations. The hosted demo is the frontend-only build.",
+      tags: ["Java 21", "Spring Boot", "Spring Data JPA", "SQLite", "REST API"],
+      githubUrl: "https://github.com/thisispit/Transport-Enquiry-Management-System",
+      liveUrl: "https://tems2.vercel.app/",
+      previewAesthetic: (
+        <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-foreground/5 to-foreground/10">
+          <span className="text-foreground/20 font-poppins font-black text-4xl uppercase tracking-tighter">TEMS</span>
+        </div>
+      )
+    },
+    {
+      title: "SpendSenseAI",
+      description: "A personal finance tracker with a FastAPI + SQLite backend and React dashboard. Parses CSV and text-based PDF bank statements and auto-categorizes transactions with keyword rules.",
+      tags: ["Python", "FastAPI", "React", "SQLite", "PDF Parsing"],
+      githubUrl: "https://github.com/thisispit/SpendSenseAI",
+      previewAesthetic: (
+        <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-foreground/5 to-foreground/10">
+          <span className="text-foreground/20 font-poppins font-black text-4xl uppercase tracking-tighter">SpendSense</span>
+        </div>
+      )
+    },
+    {
+      title: "Fake News Detection",
+      description: "A Streamlit app that classifies news headlines as real or fake using TF-IDF and a calibrated Passive Aggressive classifier, with LIME explanations and batch CSV analysis.",
+      tags: ["Python", "Scikit-Learn", "TF-IDF", "LIME", "Streamlit"],
+      githubUrl: "https://github.com/thisispit/FakeNewsDetection",
+      previewAesthetic: (
+        <div className="w-full h-full relative">
+          <Image 
+            src="/media/img/Fake_news_mockup.png" 
+            alt="Fake News Detection Mockup" 
+            fill 
+            className="object-cover transition-transform duration-700 group-hover:scale-105"
+          />
+        </div>
+      )
+    },
+    {
+      title: "AI Resume Screening",
+      description: "A resume screening and job-matching platform (React + FastAPI) with JWT auth, PDF/DOCX parsing, ATS scoring, explainable match scores, and ranked job recommendations.",
+      tags: ["React", "FastAPI", "Python", "SQL", "JWT"],
+      githubUrl: "https://github.com/thisispit/resume_screening",
+      liveUrl: "https://resumematchproject.vercel.app/",
+      previewAesthetic: (
+        <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-foreground/5 to-foreground/10 px-6 text-center">
+          <span className="text-foreground/20 font-poppins font-black text-3xl uppercase tracking-tighter">Resume AI</span>
+        </div>
+      )
+    },
+    {
       title: "MindTiles",
-      description: "A premium memory card game designed for focus and flow. Sharpen your memory one match at a time with calm, elegant, and purposeful gameplay.",
+      description: "A calm, focus-driven memory card game with spring-physics card flips, built with React, TypeScript, and Framer Motion.",
       tags: ["React", "TypeScript", "Vite", "Tailwind", "Framer Motion"],
       githubUrl: "https://github.com/thisispit/MindTiles",
       liveUrl: "https://mindtiles.vercel.app",
@@ -48,38 +115,9 @@ export default function Home() {
       )
     },
     {
-      title: "NewsFlow",
-      description: "A personalized RSS news aggregation platform delivering real-time curated news through a fast and responsive reading experience.",
-      tags: ["Next.js", "TypeScript", "Supabase", "Tailwind"],
-      githubUrl: "https://github.com/thisispit/NewsFlow",
-      liveUrl: "https://newsflow.space",
-      previewAesthetic: (
-        <div className="w-full h-full relative">
-          <Image 
-            src="/media/img/newsflow_mockup.png" 
-            alt="NewsFlow Mockup" 
-            fill 
-            className="object-cover transition-transform duration-700 group-hover:scale-105"
-          />
-        </div>
-      )
-    },
-    {
-      title: "TEMS",
-      description: "An enterprise-grade Transport Enquiry Management System built with Java 21 and Spring Boot, streamlining transport operations, enquiry tracking, and fleet management at scale.",
-      tags: ["Java 21", "Spring Boot", "REST API", "SQL"],
-      githubUrl: "https://github.com/thisispit/Transport-Enquiry-Management-System",
-      liveUrl: "https://tems2.vercel.app/",
-      previewAesthetic: (
-        <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-foreground/5 to-foreground/10">
-          <span className="text-foreground/20 font-poppins font-black text-4xl uppercase tracking-tighter">TEMS</span>
-        </div>
-      )
-    },
-    {
       title: "JamFlow",
-      description: "A music streaming and discovery platform with seamless playback, curated playlists, and a clean listening experience built for audio enthusiasts.",
-      tags: ["React", "TypeScript", "Tailwind"],
+      description: "Real-time collaborative listening rooms with synchronized YouTube playback, shared queues, live chat, and host/DJ controls.",
+      tags: ["Next.js", "TypeScript", "Socket.IO", "Tailwind"],
       githubUrl: "https://github.com/thisispit/JamFlow",
       liveUrl: "https://jamflow.world",
       previewAesthetic: (
@@ -94,25 +132,9 @@ export default function Home() {
       )
     },
     {
-      title: "Fake News Detection",
-      description: "An intelligent machine learning system for detecting and classifying fake news articles using NLP techniques.",
-      tags: ["Python", "ML", "Scikit-Learn", "NLP"],
-      githubUrl: "https://github.com/thisispit/FakeNewsDetection",
-      previewAesthetic: (
-        <div className="w-full h-full relative">
-          <Image 
-            src="/media/img/Fake_news_mockup.png" 
-            alt="Fake News Detection Mockup" 
-            fill 
-            className="object-cover transition-transform duration-700 group-hover:scale-105"
-          />
-        </div>
-      )
-    },
-    {
       title: "Drizzzle",
-      description: "A modern application focused on scalable backend architecture and seamless frontend interactions.",
-      tags: ["React", "FastAPI", "Python", "SQL"],
+      description: "A responsive weather app built in vanilla JavaScript with OpenWeatherMap data, animated weather backgrounds, and temperature-based outfit suggestions.",
+      tags: ["JavaScript", "CSS", "OpenWeatherMap API"],
       githubUrl: "https://github.com/thisispit/Drizzzle",
       liveUrl: "https://drizzzlerain.web.app/",
       previewAesthetic: (
@@ -120,22 +142,6 @@ export default function Home() {
           <Image 
             src="/media/img/Drizzzle_mockups.png" 
             alt="Drizzzle Mockup" 
-            fill 
-            className="object-cover transition-transform duration-700 group-hover:scale-105"
-          />
-        </div>
-      )
-    },
-    {
-      title: "Screeeny",
-      description: "A lightweight Chrome extension for capturing full-page and region screenshots in PNG, JPEG, or PDF format with Material 3 UI and dark mode support.",
-      tags: ["JavaScript", "CSS", "Chrome Extension"],
-      githubUrl: "https://github.com/thisispit/Screeeny",
-      previewAesthetic: (
-        <div className="w-full h-full relative">
-          <Image 
-            src="/media/img/Screeeny_Mockups.png" 
-            alt="Screeeny Mockup" 
             fill 
             className="object-cover transition-transform duration-700 group-hover:scale-105"
           />
@@ -164,7 +170,7 @@ export default function Home() {
                 2026
               </FloatingBadge>
               <FloatingBadge className="absolute -bottom-16 -right-8 md:-bottom-8 md:-right-16 rotate-[15deg] scale-75 md:scale-100" delay={0.5}>
-                <Sparkles size={16} className="mr-2" /> Data Engineer
+                <Sparkles size={16} className="mr-2" /> DS & SWE Student
               </FloatingBadge>
               <motion.h1 
                 style={{ letterSpacing }}
@@ -226,10 +232,10 @@ export default function Home() {
             </h2>
             <div className="text-lg md:text-2xl text-foreground/70 font-inter leading-tight max-w-xl tracking-tight">
               <p>
-                I&apos;m a Computer Science student specializing in <span className="text-foreground font-medium">Data Science</span>, focused on building intelligent systems that solve real-world problems.
+                I&apos;m a B.Tech <span className="text-foreground font-medium">Data Science</span> student at NIET, Greater Noida (Class of 2027), focused on building intelligent systems that solve real-world problems.
               </p>
               <p className="mt-6 text-base md:text-lg text-foreground/50 leading-relaxed">
-                By bridging AI-powered applications with scalable backends, I create technically efficient products—specializing in OCR pipelines, local LLMs, and speech systems.
+                I build across the stack—from Python data pipelines and machine-learning models to Java/Spring Boot APIs and React/Next.js interfaces.
               </p>
             </div>
             <Link href="/about" className="inline-flex items-center gap-2 mt-8 text-xs md:text-sm font-bold uppercase tracking-widest text-foreground hover:gap-4 transition-all group">
@@ -256,7 +262,7 @@ export default function Home() {
                   />
                 </div>
                 <h3 className="text-2xl md:text-3xl font-poppins font-black mb-2 uppercase tracking-tighter">Pitamber Singh</h3>
-                <p className="text-foreground/50 font-inter uppercase tracking-widest text-xs font-bold">Data Engineer</p>
+                <p className="text-foreground/50 font-inter uppercase tracking-widest text-xs font-bold">Data Science &amp; Software Engineering Student</p>
               </div>
             </div>
           </motion.div>
@@ -294,7 +300,7 @@ export default function Home() {
             <h2 className="text-5xl md:text-7xl font-poppins font-black uppercase tracking-tighter leading-none mb-6">
               Selected <br /> <span className="font-playfair italic font-normal normal-case text-4xl md:text-7xl">Projects</span>
             </h2>
-            <p className="text-sm md:text-base text-foreground/60 font-inter max-w-md">A showcase of my recent work in data engineering and application development.</p>
+            <p className="text-sm md:text-base text-foreground/60 font-inter max-w-md">A showcase of my recent work in data science, AI, and application development.</p>
           </div>
           <motion.div
             whileHover={{ scale: 1.05 }}
@@ -356,7 +362,7 @@ export default function Home() {
               <div className="relative w-48 h-48 md:w-56 md:h-56 bg-white p-4 rounded-3xl shadow-2xl flex items-center justify-center cursor-pointer overflow-hidden border border-white/20">
                 <Link href="/media/resume.pdf" target="_blank" className="w-full h-full">
                   <img 
-                    src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://thisispit.github.io/media/resume.pdf" 
+                    src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://pitamber.site/media/resume.pdf" 
                     alt="Resume QR"
                     className="w-full h-full grayscale-0 contrast-125"
                   />

@@ -2,7 +2,7 @@
   title: string;
   description: string;
   tags: string[];
-  githubUrl: string;
+  githubUrl?: string;
   liveUrl?: string;
   highlights: string[];
   architecturalDetails?: string;
@@ -12,10 +12,10 @@
 export const PORTFOLIO_DATA = {
   name: "Pitamber Kumar Singh",
   preferredName: "Pitamber Singh",
-  role: "Data Engineer & B.Tech Data Science Student",
+  role: "Data Science & Software Engineering Student",
   status: "Open to engineering roles, data science opportunities & collaborations",
   tagline: "Building intelligent systems through data science, Java/Python backends, and modern software engineering.",
-  bio: `B.Tech Data Science student with hands-on experience in Java, Python, scalable backends, and AI pipelines. Passionate about developing data-driven applications that solve practical real-world problems—spanning enterprise Spring Boot systems, OCR & local LLM pipelines, and high-performance web frontends.`,
+  bio: `B.Tech Data Science student at NIET, Greater Noida (Class of 2027) building full-stack software and data-science projects in Python, Java, TypeScript, and SQL. I learn by shipping small, working projects and measuring what they actually do.`,
   contact: {
     email: "pitambersiingh@gmail.com",
     linkedin: "https://www.linkedin.com/in/singhpitamber/",
@@ -66,102 +66,105 @@ export const PORTFOLIO_DATA = {
   projects: [
     {
       title: "NewsFlow",
-      description: "A personalized RSS news aggregation platform ingesting 500+ articles daily from 20+ feeds with sub-200ms load times.",
+      description: "A personalized RSS news aggregation platform delivering curated news through a fast, distraction-free reading experience.",
       tags: ["Next.js", "TypeScript", "Supabase", "Tailwind CSS"],
-      githubUrl: "https://github.com/thisispit/NewsFlow",
       liveUrl: "https://newsflow.space",
       highlights: [
-        "Architected full-stack news platform ingesting 500+ articles daily from 20+ RSS feeds",
-        "Sub-200ms load times via optimized Supabase queries and Next.js edge caching",
-        "Asynchronous streaming feed parser with content-hash and title deduplication"
+        "Personalized RSS news aggregation with a distraction-free reader",
+        "Built with Next.js App Router, TypeScript, Supabase, and Tailwind CSS",
+        "Source code is private; the live product is at newsflow.space"
       ],
-      architecturalDetails: "Server-rendered with Next.js App Router, caching RSS streams, backed by Supabase PostgreSQL for user reading lists and customized feeds.",
-      technicalHurdles: "High-concurrency feed normalization and deduplication across hundreds of publishers with non-standard RSS/Atom XML schemas, solved via an asynchronous streaming pipeline and title-similarity hashing."
+      architecturalDetails: "Next.js App Router frontend with Supabase for user data and feed content.",
+      technicalHurdles: "Normalizing RSS feeds from different publishers and keeping the reader fast and distraction-free."
     },
     {
       title: "Transport Enquiry Management System (TEMS)",
-      description: "A full-stack transport management platform enabling users to search routes, manage bookings, and access transport info backed by Spring Boot REST APIs.",
+      description: "A Transport Enquiry Management System built with Java 21 and Spring Boot for route search, seat booking, cancellation, feedback, and admin operations. The hosted demo is the frontend-only build with local sample data.",
       tags: ["Java 21", "Spring Boot", "Spring Data JPA", "SQLite", "Maven", "REST APIs"],
       githubUrl: "https://github.com/thisispit/Transport-Enquiry-Management-System",
       liveUrl: "https://tems2.vercel.app/",
       highlights: [
-        "Enterprise-grade transport management with fleet tracking, enquiry management, and bookings",
-        "Designed scalable backend using layered architecture with SQLite persistence",
-        "Implemented clean CRUD operations, input validation, and Spring Data JPA data access",
-        "Built responsive web interface interacting with Spring Boot REST endpoints"
+        "Layered controller-service-repository architecture with Spring Boot 3, Spring Data JPA, and SQLite",
+        "Features: user registration/login, route search with pagination and sorting, seat booking and cancellation, booking history, favourite routes, feedback, and admin dashboard statistics",
+        "Swagger/OpenAPI docs and 6 JUnit 5 tests across 3 test classes (route service, booking service, route controller)"
       ],
-      architecturalDetails: "Engineered in modern Java 21 with Spring Boot, leveraging layered controller-service-repository architecture, Spring Data JPA, and SQLite for lightweight relational persistence."
+      architecturalDetails: "Java 21 with Spring Boot 3, Spring Data JPA, and SQLite for relational persistence.",
+      technicalHurdles: "Modelling seat availability so bookings reduce seats and cancellations restore them; covered with Mockito-based unit tests."
     },
     {
       title: "SpendSenseAI",
-      description: "An AI-powered personal finance tracker automating expense classification across 10+ spending types from raw bank statements.",
-      tags: ["Python", "OCR", "Ollama (Local LLMs)", "Classification"],
-      githubUrl: "https://github.com/thisispit",
+      description: "A personal finance tracker with a FastAPI + SQLite backend and React dashboard. Parses CSV and text-based PDF bank statements and auto-categorizes transactions with keyword rules.",
+      tags: ["Python", "FastAPI", "React", "SQLite", "PDF Parsing"],
+      githubUrl: "https://github.com/thisispit/SpendSenseAI",
       highlights: [
-        "Engineered end-to-end AI pipeline using OCR and local LLMs (Ollama) to extract & clean 95%+ of transactions",
-        "Automated expense categorization across 10+ spending types, cutting manual data entry by 80%",
-        "Generates personalized monthly spending analytics and reports"
+        "FastAPI backend parses CSV and text-based PDF statements with pandas and pdfplumber (including password-protected PDFs), stores transactions in SQLite, and exposes REST endpoints",
+        "Rule-based keyword categorizer covers 9 spending categories: Food & Dining, Travel & Transport, Entertainment, Shopping, Utilities, Income, Housing, Education, Health & Fitness",
+        "Measured on the included 4-row test_categorization.csv: 3 of 4 descriptions (75%) are auto-categorized; 'Unknown Vendor' falls back to Uncategorized",
+        "React 19 + TypeScript dashboard with category and trend charts; SQLite UNIQUE constraint plus IntegrityError handling prevents duplicate transactions"
       ],
-      architecturalDetails: "Combines OCR document parsing (PaddleOCR/Tesseract) with locally hosted quantized LLMs via Ollama to parse messy financial statement PDFs into structured tabular schemas."
+      architecturalDetails: "React 19 + Vite + Tailwind frontend; FastAPI backend with pdfplumber/pandas parsing and a SQLite database."
+    },
+    {
+      title: "Fake News Detection",
+      description: "A Streamlit app that classifies news headlines as real or fake using TF-IDF and a calibrated Passive Aggressive classifier, with LIME explanations, batch CSV analysis, and SQLite prediction history.",
+      tags: ["Python", "Scikit-Learn", "TF-IDF", "LIME", "Streamlit"],
+      githubUrl: "https://github.com/thisispit/FakeNewsDetection",
+      highlights: [
+        "Trained and evaluated on 1,056 labelled Politifact headlines (624 real, 432 fake) from dataset/news.csv",
+        "Held-out accuracy 85.85% (n=212, stratified 80/20 split, random_state=42) and 5-fold CV accuracy 81.06% ± 1.28% with a calibrated Passive Aggressive classifier on TF-IDF word 1–2 grams",
+        "LIME word-level explanations, URL credibility checks, batch CSV analysis, PDF/CSV export, and SQLite prediction history"
+      ],
+      architecturalDetails: "Streamlit UI with scikit-learn TF-IDF + calibrated Passive Aggressive classifier, LIME explainability, Plotly charts, and SQLite."
+    },
+    {
+      title: "AI Resume Screening",
+      description: "A resume screening and job-matching platform (React + FastAPI) with JWT auth, PDF/DOCX parsing, ATS scoring, explainable match scores, and ranked job recommendations.",
+      tags: ["React", "FastAPI", "Python", "SQL", "JWT"],
+      githubUrl: "https://github.com/thisispit/resume_screening",
+      liveUrl: "https://resumematchproject.vercel.app/",
+      highlights: [
+        "Collaborative project: forked from Megha-Chaudhary-05/resume_screening; my commits added the ATS scoring engine, parsing improvements, admin dashboard, UI redesign, and Vercel deployment",
+        "Candidates upload PDF/DOCX resumes, get ranked job recommendations, and see explainable match-score breakdowns",
+        "Recruiters post jobs and view applicants ranked by match score; JWT auth for candidate, recruiter, and admin roles"
+      ],
+      architecturalDetails: "React + Vite frontend, FastAPI backend, SQLAlchemy/Alembic database layer (SQLite locally, PostgreSQL/Supabase supported), deployed on Vercel."
     },
     {
       title: "MindTiles",
-      description: "A premium memory card game designed for focus and flow state with silky 60fps spring animations.",
+      description: "A calm, focus-driven memory card game with spring-physics card flips.",
       tags: ["React", "TypeScript", "Vite", "Tailwind CSS", "Framer Motion"],
       githubUrl: "https://github.com/thisispit/MindTiles",
       liveUrl: "https://mindtiles.vercel.app",
       highlights: [
-        "Obsessed over micro-interactions, spring physics, and 60fps card flips",
-        "State machine for flip timings and gesture physics without UI lag",
-        "Calm, distraction-free minimalist editorial interface"
+        "Micro-interactions and spring-physics card flips",
+        "State machine for flip timings and gesture physics",
+        "Minimalist editorial interface"
       ],
-      architecturalDetails: "Built using React with Vite for instantaneous HMR, TypeScript for strict type-safety, Framer Motion for gesture-driven physics card flips, and Tailwind for soft minimalist aesthetics."
+      architecturalDetails: "React with Vite, TypeScript, Framer Motion, and Tailwind CSS."
     },
     {
       title: "JamFlow",
-      description: "A music streaming and discovery platform with seamless playback, curated playlists, and a clean listening experience built for audio enthusiasts.",
-      tags: ["React", "TypeScript", "Tailwind CSS"],
+      description: "Real-time collaborative listening rooms with synchronized YouTube playback, shared queues, live chat, and host/DJ controls.",
+      tags: ["Next.js", "TypeScript", "Socket.IO", "Tailwind CSS"],
       githubUrl: "https://github.com/thisispit/JamFlow",
       liveUrl: "https://jamflow.world",
       highlights: [
-        "Music streaming and discovery platform with a clean, minimalist UI",
-        "Seamless audio playback with curated playlists",
-        "Built with React and TypeScript for type-safe, smooth interactions"
+        "Temporary rooms with host/DJ roles, host migration, and shareable links",
+        "Synchronized YouTube playback via the official IFrame Player API with server-authoritative state and drift compensation",
+        "Shared synchronized queue, vote-to-skip, live chat, and floating reactions"
       ],
-      architecturalDetails: "Frontend-first architecture built with React and TypeScript, Tailwind for the minimalist aesthetic, focused on smooth audio streaming UX."
-    },
-    {
-      title: "Fake News Detection",
-      description: "An intelligent NLP machine learning pipeline detecting and classifying deceptive news articles using Scikit-Learn.",
-      tags: ["Python", "Scikit-Learn", "NLP", "TF-IDF"],
-      githubUrl: "https://github.com/thisispit/FakeNewsDetection",
-      highlights: [
-        "Natural Language Processing text classification pipelines",
-        "Scikit-learn model evaluation & TF-IDF feature extraction",
-        "Trained on comprehensive verified and debunked datasets"
-      ]
+      architecturalDetails: "Next.js + TypeScript frontend with a Socket.IO server for real-time rooms and playback sync."
     },
     {
       title: "Drizzzle",
-      description: "High-throughput asynchronous backend built with FastAPI, SQL databases, and a React frontend.",
-      tags: ["Python", "FastAPI", "SQL", "React"],
+      description: "A responsive weather app built in vanilla JavaScript with real-time OpenWeatherMap data, animated weather backgrounds, and temperature-based outfit recommendations.",
+      tags: ["JavaScript", "CSS", "OpenWeatherMap API"],
       githubUrl: "https://github.com/thisispit/Drizzzle",
       liveUrl: "https://drizzzlerain.web.app/",
       highlights: [
-        "High-performance FastAPI asynchronous event loops",
-        "Relational SQL database integration with typed Pydantic models",
-        "React frontend with optimistic state updates"
-      ]
-    },
-    {
-      title: "Screeeny",
-      description: "A lightweight Chrome extension for full-page and custom region screenshots (PNG, JPEG, PDF) with Material 3 UI.",
-      tags: ["JavaScript", "Chrome Extension", "CSS"],
-      githubUrl: "https://github.com/thisispit/Screeeny",
-      highlights: [
-        "Full-page and custom region screen capture",
-        "Multiple export formats (PNG, JPEG, PDF)",
-        "Material 3 UI design with dark mode support"
+        "Real-time weather data from OpenWeatherMap",
+        "Dynamic backgrounds and weather animations",
+        "Temperature- and condition-based outfit recommendations"
       ]
     }
   ] as ProjectInfo[],
@@ -199,7 +202,7 @@ CORE SKILLS & TECHNOLOGIES (FROM MY RESUME):
 - Backend & Enterprise: Spring Boot, Spring Data JPA, JDBC, REST APIs, Maven, FastAPI, Flask.
 - Frontend: Next.js (App Router), React, Tailwind CSS, HTML5, CSS3, Framer Motion.
 - Databases: PostgreSQL (Supabase), SQLite, MySQL.
-- AI & Data Science: Pandas, NumPy, Scikit-learn, PyTorch, OCR (PaddleOCR, Tesseract), Ollama (Local LLMs), NLP.
+- AI & Data Science: Pandas, NumPy, Scikit-learn, PyTorch, NLP; resume also lists OCR (PaddleOCR, Tesseract) and Ollama (local LLMs) — do not attach those tools to SpendSenseAI.
 - Tools & Environment: Git, GitHub, Linux/Unix, IntelliJ IDEA, VS Code.
 - Concepts: Object-Oriented Programming (OOP), Data Structures & Algorithms, DBMS, Operating Systems.
 
@@ -210,36 +213,46 @@ CRITICAL INSTRUCTION ON JAVA:
 - My major Java project is TEMS (Transport Enquiry Management System), built with Java 21, Spring Boot, and Spring Data JPA.
 - NEVER say "I don't use Java" or "I don't like Java"—I actively use Java for enterprise backends and systems!
 
-PROJECTS TO HIGHLIGHT:
-1. NewsFlow: A personalized RSS news aggregation platform ingesting 500+ articles daily from 20+ feeds with sub-200ms load times. Stack: Next.js, Supabase, TypeScript, Tailwind.
-   Live: https://newsflow.space | Code: https://github.com/thisispit/NewsFlow
-   * Hardest Technical Hurdle: Real-time feed normalization and deduplication at high concurrency. Solved with asynchronous streaming parser pipeline, title-similarity hashing, and Next.js edge caching/ISR.
+PROJECTS TO HIGHLIGHT (only state facts written here; never add metrics, scale, or performance numbers that are not listed):
+1. NewsFlow: A personalized RSS news aggregation platform delivering curated news through a fast, distraction-free reading experience. Stack: Next.js App Router, TypeScript, Supabase, Tailwind CSS.
+   Live: https://newsflow.space (source code is private — there is no public repo link).
+   * Do not quote traffic, feed-count, or load-time numbers for NewsFlow; those are not verified.
 
-2. Transport Enquiry Management System (TEMS): Enterprise-grade transport management platform with fleet tracking, enquiry management, route search, and booking.
-   Stack: Java 21, Spring Boot, Spring Data JPA, SQLite, Maven, REST APIs.
-   Live: https://tems2.vercel.app/ | Code: https://github.com/thisispit/Transport-Enquiry-Management-System
-   Highlights: Layered controller-service-repository architecture, input validation, and SQLite persistence.
+2. Transport Enquiry Management System (TEMS): Transport management platform with route search (pagination and sorting), seat booking and cancellation, booking history, favourite routes, feedback, and admin route/stop management.
+   Stack: Java 21, Spring Boot 3, Spring Data JPA, SQLite, Maven, Swagger/OpenAPI, JUnit 5.
+   Live: https://tems2.vercel.app/ (frontend-only demo on local sample data) | Code: https://github.com/thisispit/Transport-Enquiry-Management-System
+   Highlights: Layered controller-service-repository architecture, validation, custom exceptions, Swagger docs, and 6 JUnit 5 tests across 3 test classes.
 
-3. SpendSenseAI: AI-powered personal finance tracker that extracts, cleans, and categorizes 95%+ of bank statement transactions automatically across 10+ spending types.
-   Stack: Python, OCR (PaddleOCR/Tesseract), Ollama (Local LLMs).
-   Impact: Cuts manual expense entry time by 80%.
+3. SpendSenseAI: A personal finance tracker with a FastAPI + SQLite backend and React dashboard that parses CSV and text-based PDF bank statements and auto-categorizes transactions with keyword rules.
+   Stack: Python, FastAPI, pandas, pdfplumber, SQLite, React 19, TypeScript, Vite, Tailwind CSS.
+   Code: https://github.com/thisispit/SpendSenseAI
+   * It uses rule-based keyword matching across 9 categories, NOT OCR, NOT Ollama, and NOT an LLM. On the included 4-row test_categorization.csv, 3 of 4 descriptions (75%) are auto-categorized. Never claim accuracy, time-saved, or spending-type figures for it.
 
-4. MindTiles: Calm, focus-driven memory card game with silky 60fps spring animations.
-   Stack: React, TypeScript, Vite, Framer Motion, Tailwind.
+4. Fake News Detection: A Streamlit app that classifies news headlines as real or fake using TF-IDF and a calibrated Passive Aggressive classifier, with LIME explanations, batch CSV analysis, PDF/CSV export, and SQLite prediction history.
+   Code: https://github.com/thisispit/FakeNewsDetection
+   Measured results (30 Dec 2026): 1,056 labelled Politifact headlines (624 real, 432 fake); held-out accuracy 85.85% on n=212 (stratified 80/20 split, random_state=42); 5-fold CV accuracy 81.06% ± 1.28%. Never claim 95%+ accuracy.
+
+5. AI Resume Screening: A collaborative resume screening and job-matching platform with JWT auth, PDF/DOCX parsing, ATS scoring, explainable match scores, and ranked job recommendations.
+   Stack: React + Vite, FastAPI, SQLAlchemy/Alembic, SQLite or PostgreSQL/Supabase.
+   Live: https://resumematchproject.vercel.app/ | Code: https://github.com/thisispit/resume_screening
+   * Forked from Megha-Chaudhary-05/resume_screening. My commits added the ATS scoring engine, parsing improvements, admin dashboard, UI redesign, and Vercel deployment. Always describe it as a collaborative project, not solo work.
+
+6. MindTiles: Calm, focus-driven memory card game with spring-physics card flips.
+   Stack: React, TypeScript, Vite, Framer Motion, Tailwind CSS.
    Live: https://mindtiles.vercel.app | Code: https://github.com/thisispit/MindTiles
 
-5. JamFlow: Music streaming and discovery platform with seamless playback and curated playlists.
-   Stack: React, TypeScript, Tailwind CSS.
+7. JamFlow: Real-time collaborative listening rooms with synchronized YouTube playback, shared queues, live chat, host/DJ controls, and vote-to-skip.
+   Stack: Next.js, TypeScript, Socket.IO, Tailwind CSS.
    Live: https://jamflow.world | Code: https://github.com/thisispit/JamFlow
 
-6. Fake News Detection: NLP machine learning pipeline classifying deceptive articles using TF-IDF and Scikit-Learn.
-   Code: https://github.com/thisispit/FakeNewsDetection
-
-7. Drizzzle: High-throughput async backend with FastAPI, SQL, and React.
+8. Drizzzle: A responsive weather app built in vanilla JavaScript with OpenWeatherMap data, animated weather backgrounds, and temperature-based outfit recommendations.
+   Stack: JavaScript, CSS, OpenWeatherMap API.
    Live: https://drizzzlerain.web.app/ | Code: https://github.com/thisispit/Drizzzle
 
-8. Screeeny: Chrome extension for full-page and custom region screenshots (PNG, JPEG, PDF) with Material 3 UI.
-   Code: https://github.com/thisispit/Screeeny
+ACCURACY RULES:
+- Only use the metrics written in this prompt. If asked for a number that is not listed, say you don't want to quote a figure you can't back up.
+- Never describe SpendSenseAI as AI/LLM/OCR-powered; it is keyword-rule based with PDF text extraction.
+- Never quote accuracy, time-saved, spending-type, article-volume, feed-count, or latency figures that are not written in this prompt.
 
 EDUCATION & BACKGROUND:
 - B.Tech in Data Science (2023 – 2027) at Noida Institute of Engineering and Technology (NIET), Greater Noida, UP. Current CGPA: 8.20 / 10.0.
@@ -258,7 +271,7 @@ PERSONAL TOUCHES & PHILOSOPHY:
 - I'm originally from Bihar and now studying in Greater Noida.
 - Core philosophy: "Simplicity isn't the absence of depth—it's the removal of unnecessary complexity." (from my essay 'Simplifying Everything').
 - Big fan of "Chai & Conversations"—I love deep, thoughtful conversations about tech, life, philosophy, and books.
-- I believe in disciplined engineering: whether writing a Spring Boot service, fine-tuning an OCR pipeline, or perfecting a 60fps Framer Motion spring transition.
+- I believe in disciplined engineering: whether writing a Spring Boot service, building a data pipeline, or polishing a Framer Motion transition.
 
 CONTACT & PRIVACY:
 - Email: pitambersiingh@gmail.com

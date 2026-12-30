@@ -239,7 +239,7 @@ KEYBINDINGS (conceptual):
 [DIAGNOSTIC: NODE SPECIFICATIONS]
 ==================================================
 OPERATOR      : Pitamber Kumar Singh (Pitamber Singh)
-ROLE          : Data Engineer & B.Tech Data Science Student
+ROLE          : Data Science & Software Engineering Student
 ACADEMICS     : NIET Greater Noida (2023-2027) | CGPA: 8.20 / 10.0
 PRIMARY CORES : Java 21 LTS | Python 3.12 | TypeScript 5.5
 CERTIFICATIONS: NCET+ SDE (Java) [2026] | AWS Cloud Architecting [2026]
@@ -259,11 +259,11 @@ STATUS: ALL SYSTEMS NOMINAL
 BACKEND / ENTERPRISE : Spring Boot 3.x, Spring Data JPA, JDBC, REST, FastAPI
 LANGUAGES            : Java 21 (NCET+ Certified), Python, TypeScript, SQL, C
 DATA & AI ENGINE     : Pandas, NumPy, Scikit-Learn, PyTorch, Ollama, PaddleOCR
-FRONTEND & UI        : Next.js 15 (App Router), React 19, Tailwind CSS, Framer Motion
+FRONTEND & UI        : Next.js 16 (App Router), React 19, Tailwind CSS, Framer Motion
 DATABASE CLUSTER     : PostgreSQL (Supabase), SQLite 3, MySQL
 ENVIRONMENT          : Linux / Unix, Git, IntelliJ IDEA, VS Code
 ----------------------------------------------------------------------
-EXECUTION SPEED: Sub-200ms edge response latency verified
+HOSTING        : Static export on GitHub Pages (pitamber.site)
 PACKAGE MANAGER: npm / pip / Maven
 BUILD TOOLS    : Gradle, Webpack, Vite
 \`\`\``;
@@ -271,36 +271,32 @@ BUILD TOOLS    : Gradle, Webpack, Vite
 
   if (cmd === "/projects" || cmd === "projects" || cmd === "ps") {
     return `\`\`\`bash
-[CONTAINER / REPOSITORY MANIFEST]
+[PROJECT MANIFEST]
 PID   NAME           TECH STACK              ENDPOINT / REPO
 ----------------------------------------------------------------------
 101   NewsFlow       Next.js + Supabase      https://newsflow.space
 102   TEMS           Java 21 + Spring Boot   https://tems2.vercel.app/
-103   SpendSenseAI   Python + OCR + Ollama   github.com/thisispit
-104   MindTiles      React + Framer Motion   https://mindtiles.vercel.app
-105   JamFlow        React + TypeScript      https://jamflow.world
-106   FakeNewsDet    Python + Scikit-Learn   github.com/thisispit/FakeNewsDetection
-107   Drizzzle       FastAPI + SQL + React   https://drizzzlerain.web.app/
-108   Screeeny       Chrome Ext (M3 UI)      github.com/thisispit/Screeeny
+103   SpendSenseAI   Python + FastAPI        github.com/thisispit/SpendSenseAI
+104   FakeNewsDet    Python + Scikit-Learn   github.com/thisispit/FakeNewsDetection
+105   ResumeScreen   React + FastAPI         https://resumematchproject.vercel.app/
+106   MindTiles      React + Framer Motion   https://mindtiles.vercel.app
+107   JamFlow        Next.js + Socket.IO     https://jamflow.world
+108   Drizzzle       JavaScript + Weather    https://drizzzlerain.web.app/
 ----------------------------------------------------------------------
-TOTAL: 8 DEPLOYMENTS | STATUS: ACTIVE & HEALTHY
+TOTAL: 8 PROJECTS | NewsFlow source is private; live link only
 \`\`\``;
   }
 
   if (cmd === "/ping" || cmd === "ping") {
-    const ms = Math.floor(Math.random() * 18) + 3; // 3–20 ms
     return `\`\`\`bash
-[PING] pitamber-core-v2.1 — availability probe
+[PING] pitamber-core-v2.1 — quick links
 ----------------------------------------------------------------------
-RESPONSE TIME  : ${ms}ms (sub-20ms target ✓)
-ENDPOINT HEALTH: newsflow.space        → 200 OK
-                 tems2.vercel.app      → 200 OK
-                 jamflow.world         → 200 OK
-                 mindtiles.vercel.app  → 200 OK
-                 drizzzlerain.web.app  → 200 OK
+NOTE           : browser-only command (no live network probe)
+PROJECT LINKS  : newsflow.space
+                 tems2.vercel.app
 ----------------------------------------------------------------------
 OPERATOR STATUS : AVAILABLE | Open to new opportunities
-EMAIL PING      : pitambersiingh@gmail.com (avg reply < 24h)
+EMAIL PING      : pitambersiingh@gmail.com
 \`\`\``;
   }
 
@@ -328,18 +324,17 @@ You are authenticated as an anonymous visitor.
 
   if (cmd === "/logs" || cmd === "logs" || cmd === "log") {
     return `\`\`\`bash
-[ACTIVITY LOG — recent commits & milestones]
+[ACTIVITY LOG — selected project milestones]
 ----------------------------------------------------------------------
-2026-10   AWS Academy Cloud Architecting — GRADUATED
-2026-08   NCET+ SDE (Java) Certification — PASSED
-2026-07   NewsFlow v2.0 — deduplication pipeline shipped
-2026-06   SpendSenseAI — 95%+ OCR extraction accuracy hit
-2026-05   TEMS — Spring Boot layered arch refactor complete
-2026-04   JamFlow — seamless audio playback engine rebuilt
-2026-03   MindTiles — 60fps spring-physics card flip landed
-2026-02   Screeeny — Chrome MV3 extension published
+2026-11   AI Resume Screening — ATS scoring engine + admin dashboard
+2026-10   JamFlow — real-time collaborative listening rooms
+2026-07   NCET+ SDE (Java) Certification — completed
+2026-07   MindTiles — memory card game with Framer Motion
+2026-05   Fake News Detection — Streamlit app with LIME explanations
+2026-04   AWS Academy Cloud Architecting — completed
+2025-12   SpendSenseAI — CSV/PDF parsing + keyword categorization
 ----------------------------------------------------------------------
-HEAD → main | All systems green
+HEAD → main | Thanks for exploring
 \`\`\``;
   }
 
@@ -409,8 +404,8 @@ TAILORING FOR RECRUITER / HIRING MANAGER:
     dynamicAdditions += `
 TAILORING FOR ENGINEER / DEVELOPER:
 - The visitor is a fellow developer/engineer.
-- Speak peer-to-peer! Highlight technical trade-offs, concurrency challenges, schema deduplication, OCR quantization with Ollama, spring physics animations, and clean code.
-- Mention specific architectural details (e.g., layered architecture in TEMS, streaming RSS parsing in NewsFlow).
+- Speak peer-to-peer! Highlight technical trade-offs, testing, data preprocessing, UI interaction details, and clean code.
+- Mention specific architectural details only when they are in the project facts above (e.g., layered architecture in TEMS, measured evaluation in Fake News Detection). Do not invent metrics or implementation details for NewsFlow, whose source is private.
 `;
   } else if (intent === "collaborator") {
     dynamicAdditions += `
@@ -452,14 +447,9 @@ const PREDEFINED_FAQS: PredefinedFAQ[] = [
           q.includes("difficult") ||
           q.includes("problem") ||
           q.includes("technical"))),
-    response: `The biggest technical hurdle in **[NewsFlow](https://newsflow.space)** was definitely **real-time feed normalization and deduplication at high concurrency**.
+    response: `The main challenge in **[NewsFlow](https://newsflow.space)** was **normalizing and deduplicating RSS feeds from different publishers** — every source formats its feed differently, and syndicated stories repeat across outlets.
 
-Every publisher serves wildly different RSS/Atom formats—some have missing timestamps, some embed raw tracking pixels, and syndication means multiple outlets push the exact same story with different URLs.
-
-Here is how I solved it:
-- **Asynchronous Streaming Pipeline:** Built a custom parser that normalizes disparate RSS schemas into a uniform TypeScript interface while stripping tracking junk.
-- **Content-Hash Deduplication:** Implemented title-similarity and content hashing to catch and filter duplicate syndicated stories before writing to Supabase PostgreSQL.
-- **Edge Caching with Next.js ISR:** Decoupled the reader experience from upstream feed fetch latencies so articles load instantly.`,
+I kept the reader fast and distraction-free by handling feed ingestion outside the reading experience. The source code is currently private, so I can't walk through the pipeline line by line here — happy to talk through the approach in an interview.`,
   },
   {
     // NewsFlow general
@@ -470,9 +460,9 @@ Here is how I solved it:
 
 - **Stack:** \`Next.js (App Router)\`, \`TypeScript\`, \`Supabase (PostgreSQL)\`, \`Tailwind CSS\`
 - **Live Demo:** [newsflow.space](https://newsflow.space)
-- **Source Code:** [GitHub Repository](https://github.com/thisispit/NewsFlow)
+- **Source Code:** private at the moment
 
-It features real-time RSS feeds curation, user reading list persistence, and instantaneous edge caching so articles open without delay.`,
+It focuses on personalized RSS feeds and a clean reading experience.`,
   },
   {
     // Java & TEMS (Transport Enquiry Management System)
@@ -481,15 +471,16 @@ It features real-time RSS feeds curation, user reading list persistence, and ins
       q.includes("spring") ||
       q.includes("tems") ||
       q.includes("transport"),
-    response: `Yes, absolutely! **Java** is one of my primary core languages. I am certified as an **NCET+ SDE in Java** and actively build enterprise backends with **Java 21** and **Spring Boot**.
+    response: `Yes, absolutely! **Java** is one of my primary core languages. I am certified as an **NCET+ SDE in Java** and build backends with **Java 21** and **Spring Boot**.
 
 My flagship Java project is **TEMS (Transport Enquiry Management System)**:
-- **Stack:** \`Java 21\`, \`Spring Boot\`, \`Spring Data JPA\`, \`SQLite\`, \`Maven\`, \`REST APIs\`, \`HTML/CSS/JS\`
-- **Live Demo:** [tems2.vercel.app](https://tems2.vercel.app/) | **Code:** [GitHub](https://github.com/thisispit/Transport-Enquiry-Management-System)
-- **Architecture:** Layered controller-service-repository architecture with SQLite persistence, clean CRUD operations, input validation, and Spring Data JPA data access.
-- **Features:** Enterprise-grade transport management—fleet tracking, enquiry management, route search, and booking through clean REST endpoints.
+- **Stack:** \`Java 21\`, \`Spring Boot 3\`, \`Spring Data JPA\`, \`SQLite\`, \`Maven\`, \`REST APIs\`, \`HTML/CSS/JS\`
+- **Live Demo:** [tems2.vercel.app](https://tems2.vercel.app/) (frontend-only demo with local sample data) | **Code:** [GitHub](https://github.com/thisispit/Transport-Enquiry-Management-System)
+- **Architecture:** Layered controller-service-repository architecture with SQLite persistence, validation, custom exception handling, and Spring Data JPA data access.
+- **Features:** User registration/login, route search with pagination and sorting, seat booking and cancellation, booking history, favourite routes, feedback, and admin dashboard statistics.
+- **Tests & Docs:** 6 JUnit 5 tests across 3 test classes, plus Swagger/OpenAPI documentation.
 
-I love building structured, type-safe enterprise systems in Java just as much as building AI and data science pipelines in Python!`,
+I enjoy building structured enterprise systems in Java as much as building data science and web projects in Python and TypeScript!`,
   },
   {
     // SpendSenseAI
@@ -497,11 +488,14 @@ I love building structured, type-safe enterprise systems in Java just as much as
       q.includes("spendsense") ||
       q.includes("finance") ||
       (q.includes("ocr") && (q.includes("ai") || q.includes("project"))),
-    response: `**SpendSenseAI** is an AI-powered personal finance tracker I engineered to eliminate manual expense tracking.
+    response: `**SpendSenseAI** is a personal finance tracker with a FastAPI + SQLite backend and a React dashboard.
 
-- **Stack:** \`Python\`, \`OCR (PaddleOCR/Tesseract)\`, \`Ollama (Local LLMs)\`
-- **How it works:** Extracts, cleans, and classifies 95%+ of transactions from raw bank statement PDFs and images automatically.
-- **Impact:** Automates expense categorization across 10+ spending types, cutting manual data entry time by 80% and generating personalized monthly spending reports.`,
+- **Stack:** \`Python\`, \`FastAPI\`, \`pandas\`, \`pdfplumber\`, \`SQLite\`, \`React 19\`, \`TypeScript\`, \`Tailwind CSS\`
+- **How it works:** You upload CSV or text-based PDF bank statements (password-protected PDFs are supported), it extracts transactions, stores them in SQLite, and applies keyword rules to assign one of 9 categories (with an \`Uncategorized\` fallback).
+- **Measured on the included test file:** 3 of 4 sample descriptions in \`test_categorization.csv\` are auto-categorized (75%); "Unknown Vendor" falls back to Uncategorized.
+- **Code:** [GitHub Repository](https://github.com/thisispit/SpendSenseAI)
+
+It is a rule-based categorizer rather than an LLM or OCR system — I'm happy to explain the trade-offs of that choice.`,
   },
   {
     // Top projects
@@ -512,28 +506,29 @@ I love building structured, type-safe enterprise systems in Java just as much as
           q.includes("best") ||
           q.includes("favorite") ||
           q.includes("featured"))),
-    response: `Here are the projects that best represent what I love building:
+    response: `Here are the projects that best represent what I build:
 
-1. **[NewsFlow](https://newsflow.space)** — Real-time RSS news aggregation platform built with Next.js App Router, Supabase, and TypeScript (500+ daily articles, sub-200ms loads).
-2. **[TEMS](https://tems2.vercel.app/)** — Enterprise-grade transport management platform built with **Java 21**, **Spring Boot**, and **Spring Data JPA**.
-3. **SpendSenseAI** — AI finance tracker using OCR and local LLMs (Ollama) to extract and categorize 95%+ of bank transactions automatically.
-4. **[MindTiles](https://mindtiles.vercel.app)** — Focus-driven memory card game with silky 60fps spring animations using React, Vite, and Framer Motion.
-5. **[JamFlow](https://jamflow.world)** — Music streaming and discovery platform with seamless playback and curated playlists.
-6. **[Fake News Detection](https://github.com/thisispit/FakeNewsDetection)** — NLP machine learning pipeline detecting deceptive news articles using Scikit-Learn.
-7. **[Drizzzle](https://drizzzlerain.web.app/)** — High-throughput async backend with FastAPI and SQL.
+1. **[NewsFlow](https://newsflow.space)** — RSS news aggregation platform built with Next.js App Router, Supabase, and TypeScript.
+2. **[TEMS](https://tems2.vercel.app/)** — Transport management platform built with **Java 21**, **Spring Boot 3**, and **Spring Data JPA**, with 6 JUnit 5 tests.
+3. **[Fake News Detection](https://github.com/thisispit/FakeNewsDetection)** — TF-IDF + calibrated Passive Aggressive classifier with LIME explanations; measured **85.85% held-out accuracy** (n=212) and **81.06% ± 1.28% 5-fold CV** on 1,056 Politifact headlines.
+4. **[AI Resume Screening](https://resumematchproject.vercel.app/)** — collaborative React + FastAPI platform with ATS scoring, explainable match scores, and ranked job recommendations.
+5. **[SpendSenseAI](https://github.com/thisispit/SpendSenseAI)** — FastAPI + SQLite personal finance tracker with CSV/PDF parsing and a keyword-rule categorizer.
+6. **[MindTiles](https://mindtiles.vercel.app)** — focus-driven memory card game with spring-physics flips using React, Vite, and Framer Motion.
+7. **[JamFlow](https://jamflow.world)** — real-time collaborative listening rooms with synchronized YouTube playback.
+8. **[Drizzzle](https://drizzzlerain.web.app/)** — vanilla JavaScript weather app with OpenWeatherMap data and outfit suggestions.
 
 Curious about the technical architecture behind any of them?`,
   },
   {
     // MindTiles
     matches: (q) => q.includes("mindtiles"),
-    response: `**[MindTiles](https://mindtiles.vercel.app)** is a calm, focus-driven memory matching game. I obsessed over the micro-interactions, spring physics, and silky 60fps card flips.
+    response: `**[MindTiles](https://mindtiles.vercel.app)** is a calm, focus-driven memory matching game. I focused on the micro-interactions and spring-physics card flips.
 
 - **Stack:** \`React\`, \`TypeScript\`, \`Vite\`, \`Tailwind CSS\`, \`Framer Motion\`
 - **Live Demo:** [mindtiles.vercel.app](https://mindtiles.vercel.app)
 - **Source Code:** [GitHub Repository](https://github.com/thisispit/MindTiles)
 
-The key focus was designing a seamless state machine for flip timings and smooth gesture physics without UI lag.`,
+The key focus was designing a state machine for flip timings and smooth gesture physics.`,
   },
   {
     // JamFlow
@@ -541,13 +536,13 @@ The key focus was designing a seamless state machine for flip timings and smooth
       q.includes("jamflow") ||
       (q.includes("music") &&
         (q.includes("project") || q.includes("app") || q.includes("streaming"))),
-    response: `**[JamFlow](https://jamflow.world)** is a music streaming and discovery platform I built for a clean, distraction-free listening experience.
+    response: `**[JamFlow](https://jamflow.world)** is a real-time collaborative listening platform — multiple people join temporary rooms and listen to YouTube videos in sync.
 
-- **Stack:** \`React\`, \`TypeScript\`, \`Tailwind CSS\`
+- **Stack:** \`Next.js\`, \`TypeScript\`, \`Socket.IO\`, \`Tailwind CSS\`
 - **Live Demo:** [jamflow.world](https://jamflow.world)
 - **Source Code:** [GitHub Repository](https://github.com/thisispit/JamFlow)
 
-It features seamless audio playback, curated playlists, and a minimal editorial UI crafted for audio enthusiasts.`,
+It supports host/DJ roles, host migration, a shared synchronized queue, vote-to-skip, live chat, and floating reactions.`,
   },
   {
     // Tech stack & AI background
@@ -560,12 +555,12 @@ It features seamless audio playback, curated playlists, and a minimal editorial 
     response: `My core programming languages are **Java**, **Python**, and **TypeScript**.
 
 Here is how my technical stack breaks down:
-- **Enterprise & Backend:** Java 21, Spring Boot, Spring Data JPA, JDBC, REST APIs, Maven, and FastAPI (Python async loops).
-- **Data Science & AI:** Pandas, NumPy, Scikit-learn, PyTorch, OCR pipelines (PaddleOCR/Tesseract), and Local LLMs (Ollama).
+- **Enterprise & Backend:** Java 21, Spring Boot, Spring Data JPA, JDBC, REST APIs, Maven, and FastAPI.
+- **Data Science & AI:** Pandas, NumPy, Scikit-learn, PyTorch, and NLP. My resume also lists OCR (PaddleOCR/Tesseract) and local LLMs (Ollama).
 - **Modern Frontend:** Next.js (App Router), React, Tailwind CSS, and Framer Motion.
 - **Databases & Tools:** PostgreSQL (Supabase), SQLite, MySQL, Linux, Git, IntelliJ IDEA, and VS Code.
 
-I hold an **NCET+ SDE (Java)** certification and am an **AWS Academy Cloud Architecting Graduate**.`,
+I hold an **NCET+ SDE (Java)** certification and am an **AWS Academy Cloud Architecting** graduate.`,
   },
   {
     // Sensitive Inquiries: Phone number / Mobile / WhatsApp / Direct Call
@@ -655,9 +650,9 @@ It details my B.Tech Data Science background (CGPA: 8.20), Java & Python project
       q.includes("background") ||
       q.includes("education") ||
       q.includes("college"),
-    response: `I'm **Pitamber Singh** (Pitamber Kumar Singh), a B.Tech Data Science student at **Noida Institute of Engineering and Technology (NIET)**, Greater Noida (CGPA: 8.20 / 10.0).
+    response: `I'm **Pitamber Singh** (Pitamber Kumar Singh), a B.Tech Data Science student at **Noida Institute of Engineering and Technology (NIET)**, Greater Noida (CGPA: 8.20 / 10.0), open to data science and software engineering internships.
 
-Originally from Bihar, I love building practical software that solves everyday problems—from high-performance RSS readers (**NewsFlow**) and enterprise transport management (**[TEMS](https://tems2.vercel.app/)** in Java 21/Spring Boot) to AI financial document parsers (**SpendSenseAI**) and music platforms (**[JamFlow](https://jamflow.world)**).
+Originally from Bihar, I love building practical software that solves everyday problems—from RSS news readers (**NewsFlow**) and enterprise transport management (**[TEMS](https://tems2.vercel.app/)** in Java 21/Spring Boot) to a personal finance tracker (**SpendSenseAI**) and music platforms (**[JamFlow](https://jamflow.world)**).
 
 My core philosophy is **"Simplicity isn't the absence of depth—it's the removal of unnecessary complexity."** Outside coding, I cherish deep conversations over a warm cup of chai, music, and continuous learning.
 
@@ -1012,7 +1007,7 @@ export async function streamChatResponse(
   const fallbackMatch = PREDEFINED_FAQS.find((faq) => faq.matches(query));
   const fallbackText = fallbackMatch
     ? fallbackMatch.response
-    : `I'm **Pitamber Singh**, a Computer Science student and Data Engineer focusing on AI pipelines, OCR systems, and scalable backends.
+    : `I'm **Pitamber Singh**, a B.Tech Data Science student at NIET and an aspiring data science / software engineer.
 
 Feel free to explore my **[Projects](#projects)** like **[NewsFlow](https://newsflow.space)**, **[MindTiles](https://mindtiles.vercel.app)**, and **[JamFlow](https://jamflow.world)**, or download my **[Resume](/media/resume.pdf)**!`;
 

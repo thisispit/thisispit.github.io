@@ -79,10 +79,10 @@ export default function AboutPage() {
               </h1>
               <div className="text-lg md:text-2xl text-foreground/70 font-inter leading-tight max-w-xl tracking-tight">
                 <p>
-                  I&apos;m a Computer Science student specializing in <span className="text-foreground font-medium">Data Science</span>, focused on building intelligent systems that solve real-world problems.
+                  I&apos;m a B.Tech <span className="text-foreground font-medium">Data Science</span> student at NIET, Greater Noida (Class of 2027), focused on building intelligent systems that solve real-world problems.
                 </p>
                 <p className="mt-6 text-base md:text-lg text-foreground/50 leading-relaxed">
-                  By bridging AI-powered applications with scalable backends, I create technically efficient products—specializing in OCR pipelines, local LLMs, and speech systems.
+                  I build across the stack—from Python data pipelines and machine-learning models to Java/Spring Boot APIs and React/Next.js interfaces.
                 </p>
               </div>
             </motion.div>
@@ -106,7 +106,7 @@ export default function AboutPage() {
                     />
                   </div>
                   <h3 className="text-2xl md:text-3xl font-poppins font-black mb-2 uppercase tracking-tighter">Pitamber Singh</h3>
-                  <p className="text-foreground/50 font-inter uppercase tracking-widest text-xs font-bold">Data Engineer</p>
+                  <p className="text-foreground/50 font-inter uppercase tracking-widest text-xs font-bold">Data Science &amp; Software Engineering Student</p>
                 </div>
               </div>
             </motion.div>
