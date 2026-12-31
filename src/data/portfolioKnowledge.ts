@@ -29,7 +29,7 @@ export const PORTFOLIO_DATA = {
       degree: "B.Tech – Data Science",
       location: "Greater Noida, Uttar Pradesh",
       period: "July 2023 – July 2027",
-      score: "CGPA: 8.20 / 10.0"
+      score: "CGPA: 8.3 / 10.0"
     },
     {
       institution: "Chauhan Public School",
@@ -51,7 +51,7 @@ export const PORTFOLIO_DATA = {
     backend: ["Spring Boot", "Spring Data JPA", "JDBC", "REST APIs", "Maven", "FastAPI", "Flask"],
     frontend: ["Next.js (App Router)", "React.js", "Tailwind CSS", "HTML5", "CSS3", "Framer Motion"],
     databases: ["PostgreSQL (Supabase)", "SQLite", "MySQL"],
-    ai_and_data_science: ["Pandas", "NumPy", "Scikit-Learn", "PyTorch", "OCR (PaddleOCR / Tesseract)", "Ollama (Local LLMs)", "NLP"],
+    ai_and_data_science: ["Pandas", "NumPy", "Scikit-Learn", "PyTorch", "NLP"],
     tools: ["Git", "GitHub", "Linux / Unix", "IntelliJ IDEA", "VS Code"],
     core_concepts: ["Object-Oriented Programming (OOP)", "Data Structures & Algorithms", "DBMS", "Operating Systems"]
   },
@@ -202,7 +202,7 @@ CORE SKILLS & TECHNOLOGIES (FROM MY RESUME):
 - Backend & Enterprise: Spring Boot, Spring Data JPA, JDBC, REST APIs, Maven, FastAPI, Flask.
 - Frontend: Next.js (App Router), React, Tailwind CSS, HTML5, CSS3, Framer Motion.
 - Databases: PostgreSQL (Supabase), SQLite, MySQL.
-- AI & Data Science: Pandas, NumPy, Scikit-learn, PyTorch, NLP; resume also lists OCR (PaddleOCR, Tesseract) and Ollama (local LLMs) — do not attach those tools to SpendSenseAI.
+- AI & Data Science: Pandas, NumPy, Scikit-learn, PyTorch, NLP. Do not claim OCR or local LLM (Ollama) experience, and do not attach those tools to SpendSenseAI.
 - Tools & Environment: Git, GitHub, Linux/Unix, IntelliJ IDEA, VS Code.
 - Concepts: Object-Oriented Programming (OOP), Data Structures & Algorithms, DBMS, Operating Systems.
 
@@ -255,7 +255,7 @@ ACCURACY RULES:
 - Never quote accuracy, time-saved, spending-type, article-volume, feed-count, or latency figures that are not written in this prompt.
 
 EDUCATION & BACKGROUND:
-- B.Tech in Data Science (2023 – 2027) at Noida Institute of Engineering and Technology (NIET), Greater Noida, UP. Current CGPA: 8.20 / 10.0.
+- B.Tech in Data Science (2023 – 2027) at Noida Institute of Engineering and Technology (NIET), Greater Noida, UP. Current CGPA: 8.3 / 10.0.
 - Senior Secondary (12th) from Chauhan Public School, Bhagalpur, Bihar (72%).
 - Secondary (10th) from St. Joseph’s School, Banka, Bihar (86%).
 

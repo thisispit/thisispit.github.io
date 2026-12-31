@@ -240,7 +240,7 @@ KEYBINDINGS (conceptual):
 ==================================================
 OPERATOR      : Pitamber Kumar Singh (Pitamber Singh)
 ROLE          : Data Science & Software Engineering Student
-ACADEMICS     : NIET Greater Noida (2023-2027) | CGPA: 8.20 / 10.0
+ACADEMICS     : NIET Greater Noida (2023-2027) | CGPA: 8.3 / 10.0
 PRIMARY CORES : Java 21 LTS | Python 3.12 | TypeScript 5.5
 CERTIFICATIONS: NCET+ SDE (Java) [2026] | AWS Cloud Architecting [2026]
 MEMORY HEAP   : Optimal | Thread Safety: Guaranteed
@@ -258,7 +258,7 @@ STATUS: ALL SYSTEMS NOMINAL
 ----------------------------------------------------------------------
 BACKEND / ENTERPRISE : Spring Boot 3.x, Spring Data JPA, JDBC, REST, FastAPI
 LANGUAGES            : Java 21 (NCET+ Certified), Python, TypeScript, SQL, C
-DATA & AI ENGINE     : Pandas, NumPy, Scikit-Learn, PyTorch, Ollama, PaddleOCR
+DATA & AI ENGINE     : Pandas, NumPy, Scikit-Learn, PyTorch
 FRONTEND & UI        : Next.js 16 (App Router), React 19, Tailwind CSS, Framer Motion
 DATABASE CLUSTER     : PostgreSQL (Supabase), SQLite 3, MySQL
 ENVIRONMENT          : Linux / Unix, Git, IntelliJ IDEA, VS Code
@@ -397,7 +397,7 @@ REAL-TIME CONTEXT:
     dynamicAdditions += `
 TAILORING FOR RECRUITER / HIRING MANAGER:
 - The visitor appears to be a recruiter or hiring manager.
-- Emphasize work ethic, strong foundation in Java 21 / Spring Boot & Python Data Science, 8.20 CGPA at NIET, certifications (NCET+ SDE Java, AWS Cloud), and direct email ([pitambersiingh@gmail.com](mailto:pitambersiingh@gmail.com)) / [Resume](/media/resume.pdf).
+- Emphasize work ethic, strong foundation in Java 21 / Spring Boot & Python Data Science, 8.3 CGPA at NIET, certifications (NCET+ SDE Java, AWS Cloud), and direct email ([pitambersiingh@gmail.com](mailto:pitambersiingh@gmail.com)) / [Resume](/media/resume.pdf).
 - Keep it articulate, confident, and proactive.
 `;
   } else if (intent === "engineer") {
@@ -556,7 +556,7 @@ It supports host/DJ roles, host migration, a shared synchronized queue, vote-to-
 
 Here is how my technical stack breaks down:
 - **Enterprise & Backend:** Java 21, Spring Boot, Spring Data JPA, JDBC, REST APIs, Maven, and FastAPI.
-- **Data Science & AI:** Pandas, NumPy, Scikit-learn, PyTorch, and NLP. My resume also lists OCR (PaddleOCR/Tesseract) and local LLMs (Ollama).
+- **Data Science & AI:** Pandas, NumPy, Scikit-learn, PyTorch, and NLP.
 - **Modern Frontend:** Next.js (App Router), React, Tailwind CSS, and Framer Motion.
 - **Databases & Tools:** PostgreSQL (Supabase), SQLite, MySQL, Linux, Git, IntelliJ IDEA, and VS Code.
 
@@ -638,7 +638,7 @@ I'm always open to discussing software engineering roles, data science opportuni
 
 📄 [**Pitamber Singh Resume (PDF)**](${PORTFOLIO_DATA.contact.resumeUrl})
 
-It details my B.Tech Data Science background (CGPA: 8.20), Java & Python projects, and technical certifications.`,
+It details my B.Tech Data Science background (CGPA: 8.3), Java & Python projects, and technical certifications.`,
   },
   {
     // Who is Pitamber / About
@@ -650,7 +650,7 @@ It details my B.Tech Data Science background (CGPA: 8.20), Java & Python project
       q.includes("background") ||
       q.includes("education") ||
       q.includes("college"),
-    response: `I'm **Pitamber Singh** (Pitamber Kumar Singh), a B.Tech Data Science student at **Noida Institute of Engineering and Technology (NIET)**, Greater Noida (CGPA: 8.20 / 10.0), open to data science and software engineering internships.
+    response: `I'm **Pitamber Singh** (Pitamber Kumar Singh), a B.Tech Data Science student at **Noida Institute of Engineering and Technology (NIET)**, Greater Noida (CGPA: 8.3 / 10.0), open to data science and software engineering internships.
 
 Originally from Bihar, I love building practical software that solves everyday problems—from RSS news readers (**NewsFlow**) and enterprise transport management (**[TEMS](https://tems2.vercel.app/)** in Java 21/Spring Boot) to a personal finance tracker (**SpendSenseAI**) and music platforms (**[JamFlow](https://jamflow.world)**).
 
@@ -945,7 +945,7 @@ export async function streamChatResponse(
     query === "sup"
   ) {
     const time = getIndianTimeInfo();
-    const greetingResponse = `${time.casualGreeting} Glad you dropped by!\n\nI'm Pitamber's AI companion. You can ask me about my engineering work (like **[NewsFlow](https://newsflow.space)**, **[TEMS](https://tems2.vercel.app/)**, or **[JamFlow](https://jamflow.world)**), my tech stack, grab my **[Resume](/media/resume.pdf)**, or type \`/debug\` to enter developer terminal mode. What's on your mind?`;
+    const greetingResponse = `${time.casualGreeting} Glad you dropped by!\n\nI'm Pitamber's interactive portfolio guide. You can ask me about my engineering work (like **[NewsFlow](https://newsflow.space)**, **[TEMS](https://tems2.vercel.app/)**, or **[JamFlow](https://jamflow.world)**), my tech stack, grab my **[Resume](/media/resume.pdf)**, or type \`/debug\` to enter developer terminal mode. What's on your mind?`;
     await streamPredefinedText(greetingResponse, onChunk, signal);
     return;
   }

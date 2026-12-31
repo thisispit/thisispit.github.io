@@ -22,7 +22,7 @@ This portfolio is a static Next.js export deployed to **GitHub Pages** via GitHu
   - [MindTiles](https://mindtiles.vercel.app) — React + Framer Motion memory card game
   - [JamFlow](https://jamflow.world) — real-time collaborative listening rooms (Next.js + Socket.IO)
   - [Drizzzle](https://drizzzlerain.web.app/) — vanilla JavaScript weather app
-- **Ask Pit:** a portfolio chatbot whose knowledge (`src/data/portfolioKnowledge.ts`, `src/lib/chatService.ts`) uses the same verified project facts and links. When you change a project or metric on the site, update these two files too.
+- **Ask Pit:** an interactive, client-side portfolio guide (static FAQ/prompt routing; not an LLM or AI agent) whose knowledge (`src/data/portfolioKnowledge.ts`, `src/lib/chatService.ts`) uses the same verified project facts and links. When you change a project or metric on the site, update these two files too.
 
 ## 🛠 Tech Stack
 
